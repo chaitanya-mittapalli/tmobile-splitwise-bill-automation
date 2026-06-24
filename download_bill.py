@@ -8,3 +8,9 @@ BILLS_DIR = Path.home() / "tmobile-bills"
 INBOX_DIR = BILLS_DIR / "inbox"
 DONE_DIR = BILLS_DIR / "done"
 ENV_FILE = Path(__file__).parent / ".env"
+
+
+def already_downloaded(year: int, month: int) -> bool:
+    """Return True if this month's bill PDF exists in inbox or done."""
+    pattern = f"{year}-{month:02d}-tmobile.pdf"
+    return (INBOX_DIR / pattern).exists() or (DONE_DIR / pattern).exists()
