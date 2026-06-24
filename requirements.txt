@@ -3,5 +3,9 @@ Pillow==10.4.0
 requests==2.32.3
 python-dotenv==1.0.1
 playwright==1.44.0
+playwright-stealth==2.0.3
 pyotp==2.9.0
 pytest==8.2.2
+undetected-chromedriver==3.5.5
+selenium==4.45.0
+browser-cookie3==0.20.1
