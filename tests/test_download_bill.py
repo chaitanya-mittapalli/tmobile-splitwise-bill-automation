@@ -36,3 +36,10 @@ def test_not_yet_downloaded(tmp_path):
     from download_bill import already_downloaded
     with patch("download_bill.INBOX_DIR", inbox), patch("download_bill.DONE_DIR", done):
         assert already_downloaded(2026, 6) is False
+
+
+def test_generate_totp_returns_six_digits():
+    from download_bill import generate_totp
+    code = generate_totp("JBSWY3DPEHPK3PXP")
+    assert len(code) == 6
+    assert code.isdigit()
