@@ -20,3 +20,8 @@ def already_downloaded(year: int, month: int) -> bool:
 def generate_totp(secret: str) -> str:
     """Generate current 6-digit TOTP code from secret key."""
     return pyotp.TOTP(secret).now()
+
+
+def pdf_filename(year: int, month: int) -> str:
+    """Return the standard PDF filename for a given month."""
+    return f"{year}-{month:02d}-tmobile.pdf"

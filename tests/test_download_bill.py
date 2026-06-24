@@ -43,3 +43,10 @@ def test_generate_totp_returns_six_digits():
     code = generate_totp("JBSWY3DPEHPK3PXP")
     assert len(code) == 6
     assert code.isdigit()
+
+
+def test_pdf_filename_format():
+    from download_bill import pdf_filename
+    assert pdf_filename(2026, 6) == "2026-06-tmobile.pdf"
+    assert pdf_filename(2026, 12) == "2026-12-tmobile.pdf"
+    assert pdf_filename(2026, 1) == "2026-01-tmobile.pdf"
