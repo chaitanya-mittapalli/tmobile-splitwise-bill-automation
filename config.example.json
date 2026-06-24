@@ -1,0 +1,28 @@
+{
+  "splitwise_group_id": "FILL_IN_GROUP_ID",
+  "splitwise_paid_by_user_id": "FILL_IN_YOUR_USER_ID",
+  "expenses": [
+    {
+      "splitwise_name": "Family Member 1 Family",
+      "splitwise_user_id": "FILL_IN_USER_ID",
+      "lines": [
+        { "number": "FILL_IN_PHONE_NUMBER", "label": "Family Member 1" },
+        { "number": "FILL_IN_PHONE_NUMBER", "label": "Family Member 1 Spouse" }
+      ]
+    },
+    {
+      "splitwise_name": "Family Member 2",
+      "splitwise_user_id": "FILL_IN_USER_ID",
+      "lines": [
+        { "number": "FILL_IN_PHONE_NUMBER", "label": "Family Member 2" }
+      ]
+    },
+    {
+      "splitwise_name": "Family Member 3",
+      "splitwise_user_id": "FILL_IN_USER_ID",
+      "lines": [
+        { "number": "FILL_IN_PHONE_NUMBER", "label": "Family Member 3 Spouse" }
+      ]
+    }
+  ]
+}
